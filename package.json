@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-mvp",
+  "version": "1.0.0",
+  "description": "WhatsApp coaching MVP - capture now, compute later",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "send:challenge": "node daily-job.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "openai": "^6.10.0",
+    "pg": "^8.16.3",
+    "twilio": "^5.10.7"
+  }
+}
